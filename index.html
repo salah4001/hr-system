@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html hang="en"
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport"content="width=device-width,initial-scale=1.0">
+   <litle>company mangment system</litle>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+       <h2>company system</h2>
+
+        <ul>
+    <li><a href="index.html">Dashboard</a></li>
+
+    <li><a href="employees.html">Employees</a></li>
+
+    <li><a href="#">Departments</a></li>
+
+    <li><a href="#">Attendance</a></li>
+
+    <li><a href="#">Salaries</a></li>
+
+    <li><a href="#">Settings</a></li>
+</ul>
+    </div>
+    <div class="main-content">
+        <h1>Dashboard</h1>
+        <p>welcome to company managment system</p>
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Employees</h3>
+                <h2>150</h2>
+            </div>
+            <div class="card">
+                <h3>Total Departments</h3>
+                <h2>8</h2>
+            </div>
+            <div class="card">
+                <h3>Total salaries</h3>
+                <h2>$45,000</h2>
+            </div>
+        </div>
+        <div class="Employees-section">
+        <div class="section-header"><div class="chart-section">
+    <h2>Employee Statistics</h2>
+
+    <div class="chart">
+        <div class="bar" style="height: 60%">
+            <span>HR</span>
+        </div>
+
+        <div class="bar" style="height: 85%">
+            <span>IT</span>
+        </div>
+
+        <div class="bar" style="height: 45%">
+            <span>Sales</span>
+        </div>
+
+        <div class="bar" style="height: 70%">
+            <span>Finance</span>
+        </div>
+    </div>
+</div>
+
+            <h2>Recent Employees</h2>
+            <button class="add-btn">+Add Employees</button>
+        </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>name</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Ahmed Emad</td>
+                        <td>IT</td>
+                        <td>$15.000</td>
+                        <td>Active</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Yoseef Emad</td>
+                        <td> HR</td>
+                        <td>$700</td>
+                        <td class="Status-active">Active</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="model"id="employeeModal">
+    <div class="model-content">
+        <h2>Add New Employee</h2>
+
+        <input type="text" id="employeeName" placeholder="Employee name=">
+
+        <input type="text" id="employeeDepartment" placeholder="Department">
+
+        <input type="number" id="employeeSalarey" placeholder="Salary">
+        
+        <button id="save employee">Save
+             Employee</button>
+        <button id="closeModel">Cancel</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <!-- Modal -->
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <h2>Welcome</h2>
+
+        <input type="text" placeholder="Enter your name">
+
+        <input type="email" placeholder="Enter your email">
+
+        <button onclick="closeModal()">Close</button>
+
+    </div>
+
+</div>
+
+</body>
+<div class="sidebar">
+    <h2>Management</h2>
+
+    <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="employees.html">Employees</a></li>
+        <li><a href="#">Departments</a></li>
+        <li><a href="#">Attendance</a></li>
+        <li><a href="#">Salaries</a></li>
+        <li>Settings</li>
+    </ul>
+</div>
+</html>
+    
+
+    
+

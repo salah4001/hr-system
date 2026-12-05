@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salaries Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>Management</h2>
+
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="salaries.html">Salaries</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+
+            <h1>Salaries Management</h1>
+
+            <div class="card">
+                <h3>Employee Salary</h3>
+
+                <input type="text" id="employeeName"
+                    placeholder="Employee Name">
+
+                <input type="number" id="basicSalary"
+                    placeholder="Basic Salary">
+
+                <input type="number" id="bonus"
+                    placeholder="Bonus">
+
+                <input type="number" id="deduction"
+                    placeholder="Deduction">
+
+                <button onclick="addSalary()">Calculate Salary</button>
+            </div>
+
+            <h2>Salary Records</h2>
+
+            <div id="salaryList"></div>
+
+        </main>
+
+    </div>
+
+    <script src="salaries.js"></script>
+
+</body>
+</html>

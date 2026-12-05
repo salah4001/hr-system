@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>Management</h2>
+
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="#">Attendance</a></li>
+                <li><a href="#">Salaries</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h1>Departments</h1>
+
+            <div class="card">
+                <h3>Departments Management</h3>
+                <p>Manage your company departments here.</p>
+
+                <button onclick="addDepartment()">
+                    Add Department
+                </button>
+            </div>
+
+            <div id="departmentList"></div>
+
+        </main>
+
+    </div>
+
+    <script src="departments.js"></script>
+
+</body>
+</html>

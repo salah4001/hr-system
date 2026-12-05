@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Employees Management</h1>
+
+    <div class="employees-container">
+<h2>All Employees</h2>
+
+<input type="text" id="searchEmployee"
+placeholder="Search Employee..."
+ oninput="displayEmployees()">
+
+<button onclick="addEmployee()">Add Employee</button>
+<select id="employeeDepartment">
+    <option value="">Select Department</option>
+</select>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Position</th>
+            <th>Department</th>
+            <th>Salary</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody id="employeeList"></tbody>
+</table>
+</div>
+</main>
+</div>
+<script src="employees.js"></script>
+        
+
+</body>
+</html>

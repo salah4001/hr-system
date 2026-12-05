@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>Management</h2>
+
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="#">Salaries</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+
+            <h1>Attendance Management</h1>
+
+            <div class="card">
+                <h3>Employee Attendance</h3>
+
+                <input type="text" id="employeeName"
+                    placeholder="Enter Employee Name">
+
+                <button onclick="checkIn()">Check In</button>
+
+                <button onclick="checkOut()">Check Out</button>
+            </div>
+
+            <h2>Attendance Records</h2>
+
+            <div id="attendanceList"></div>
+
+        </main>
+
+    </div>
+
+    <script src="attendance.js"></script>
+
+</body>
+</html>
